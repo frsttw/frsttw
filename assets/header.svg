@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="180" viewBox="0 0 1000 180">
+  <defs>
+    <linearGradient id="red" x2="1" y2="1">
+      <stop stop-color="#9d101d"/>
+      <stop offset="0.55" stop-color="#ff666b"/>
+      <stop offset="1" stop-color="#40050b"/>
+    </linearGradient>
+  </defs>
+  <path fill="#000" d="M0 0h1000v180H0z"/>
+  <path fill="url(#red)" opacity=".75" d="M0 86.39999999999999 Q125 21.599999999999998 250 86.39999999999999 T500 86.39999999999999 T750 86.39999999999999 T1000 86.39999999999999 V180 H0Z">
+    <animate attributeName="opacity" values=".55;.9;.55" dur="5s" repeatCount="indefinite"/>
+  </path>
+  <path fill="#190207" d="M0 122.4 Q125 57.6 250 122.4 T500 122.4 T750 122.4 T1000 122.4 V180 H0Z"/>
+  <path fill="#000" d="M0 144.0 Q125 90.0 250 144.0 T500 144.0 T750 144.0 T1000 144.0 V180 H0Z"/>
+</svg>

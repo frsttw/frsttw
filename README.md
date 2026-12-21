@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=6A0DAD&height=180&section=header" alt="Animated purple header" />
+  <img src="./assets/header.svg" alt="Animated red and black header" />
 </p>
 
 <div align="center">
@@ -10,7 +10,7 @@
 
 Building web experiences and Discord bot automations.
 
-[![Website](https://img.shields.io/badge/Website-frstt.dev-7c3aed?style=for-the-badge&logo=google-chrome&logoColor=white)](https://frstt.dev)
+[![Website](https://img.shields.io/badge/Website-frstt.dev-9d101d?style=for-the-badge&logo=google-chrome&logoColor=white)](https://frstt.dev)
 [![GitHub](https://img.shields.io/badge/GitHub-frsttw-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/frsttw)
 
 </div>
@@ -54,16 +54,16 @@ Building web experiences and Discord bot automations.
 ## 📊 Statistics
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=frsttw&show_icons=true&hide_border=true&title_color=a855f7&icon_color=c084fc&text_color=c4b5fd&bg_color=0d1117" alt="GitHub statistics" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=frsttw&layout=compact&hide_border=true&title_color=a855f7&text_color=c4b5fd&bg_color=0d1117" alt="Most used languages" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=frsttw&show_icons=true&hide_border=true&title_color=ff666b&icon_color=ff666b&text_color=e8e6e3&bg_color=000000" alt="GitHub statistics" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=frsttw&layout=compact&hide_border=true&title_color=ff666b&text_color=e8e6e3&bg_color=000000" alt="Most used languages" />
 </div>
 
 <div align="center">
-  <img src="https://streak-stats.demolab.com?user=frsttw&theme=midnight-purple&hide_border=true" alt="Contribution streak" />
+  <img src="https://streak-stats.demolab.com?user=frsttw&background=000000&stroke=9d101d&ring=ff666b&fire=ff666b&currStreakNum=e8e6e3&sideNums=e8e6e3&currStreakLabel=ff666b&sideLabels=e8e6e3&dates=ac9999&hide_border=true" alt="Contribution streak" />
 </div>
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=frsttw&bg_color=0d1117&color=c084fc&line=a855f7&point=f5d0fe&area=true&hide_border=true" alt="GitHub activity graph" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=frsttw&bg_color=000000&color=ff666b&line=ff666b&point=ffb1ad&area=true&hide_border=true" alt="GitHub activity graph" />
 </div>
 
 <div align="center">
@@ -73,5 +73,5 @@ Thanks for visiting! Explore my projects on [GitHub](https://github.com/frsttw) 
 </div>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=6A0DAD&height=100&section=footer" alt="Animated purple footer" />
+  <img src="./assets/footer.svg" alt="Animated red and black footer" />
 </p>
