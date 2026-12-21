@@ -53,6 +53,10 @@ Building web experiences and Discord bot automations.
 
 ## 📊 Statistics
 
+<p align="center">
+  <img src="./assets/contributions.svg" alt="GitHub contributions calendar in red and black" />
+</p>
+
 <div align="center">
   <img height="165" src="https://github-readme-stats.vercel.app/api?username=frsttw&show_icons=true&hide_border=true&title_color=ff666b&icon_color=ff666b&text_color=e8e6e3&bg_color=000000" alt="GitHub statistics" />
   <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=frsttw&layout=compact&hide_border=true&title_color=ff666b&text_color=e8e6e3&bg_color=000000" alt="Most used languages" />
