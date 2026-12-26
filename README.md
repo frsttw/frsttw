@@ -46,7 +46,7 @@ Building web experiences and Discord bot automations.
 
 | Project | Description | Technologies |
 | --- | --- | --- |
-| [FrsttBoost-Windows](https://github.com/frsttw/FrsttBoost-Windows) | Windows 11 and CS2 performance profiles | C# |
+| [FrsttBoost](https://github.com/frsttw/FrsttBoost) | Windows 11 performance profiles, automatic CS2 optimizations, and FPS comparisons | C# |
 | [VSY Video Downloader](https://github.com/frsttw/VSY-Video-Downloader) | Desktop interface for yt-dlp and FFmpeg, coordinating video downloads, audio extraction, and media conversion | Python |
 | [Vsy Converter](https://github.com/frsttw/vsy-converter) | Desktop interface for ImageMagick and FFmpeg, coordinating image conversion, GIF creation, and media cuts | Python |
 | [Vsy Codes](https://github.com/frsttw/vsy-codes) | Discord bot systems for economy, moderation, and automation | JavaScript |
